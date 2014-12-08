@@ -27,6 +27,6 @@
 
 **「鎌倉にしらす丼、食べに行かない？」**  
 
-と、[zakkyさん](https://github.com/kou-ishizaki)に騙されて(?)[鎌倉BAKUHU!!](http://devlove-kamakura.doorkeeper.jp/events/7226)へ参加。  
+と、[zakkyさん](https://github.com/kou-ishizaki)に騙されて(?)[鎌倉BAKUHU!!](http://devlove-kamakura.doorkeeper.jp/events/7226)へ参加。
 >実は30オーバーにして**人生初めて**の勉強会!!  
 
