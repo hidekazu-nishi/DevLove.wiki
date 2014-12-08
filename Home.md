@@ -1,12 +1,9 @@
 
-## DevLOVE Advent Calendar 2014 「越境」36日目
+## DevLOVE
 
 ***
-この記事は、[DevLOVE Advent Calendar 2014 「越境」](http://devlove.doorkeeper.jp/events/14580)の36日目(12/13)の記事です。
 
-昨日の、はまーやからバトンを頂きました。
+DevLOVE Advent Calendar 2014 「越境」を掲載する場所がなかったので、
+Git-Hub初めて見たw
 
-***
-**自己紹介**
-
-**越境のはじまり**
+DevLovingな日々を何か書いていきますー
