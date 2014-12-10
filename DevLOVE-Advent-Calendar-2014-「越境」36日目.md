@@ -1,5 +1,5 @@
 
-## 「越境」しないと何が壁かも分からない
+## 気がついてたら色々「越境」してた
 
 ***
 この記事は、[DevLOVE Advent Calendar 2014 「越境」](http://devlove.doorkeeper.jp/events/14580)の36日目(12/13)の記事です。
