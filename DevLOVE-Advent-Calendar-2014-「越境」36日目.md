@@ -1,5 +1,5 @@
 
-## 引きこもりエンジニアが外へ出るまで
+## 引きこもりエンジニアが「越境」する
 
 ***
 この記事は、[DevLOVE Advent Calendar 2014 「越境」](http://devlove.doorkeeper.jp/events/14580)の36日目の記事です。
