@@ -1,10 +1,7 @@
 # DevLOVE Advent Calendar 2015  
 
 ***
-この記事は、[DevLOVE Advent Calendar 2015 「Diff」](http://www.adventar.org/calendars/1167)のX日目の記事です。
-
-昨日の、Xさんからバトンを頂きました。
-
+この記事は、[DevLOVE Advent Calendar 2015 「Diff」](http://www.adventar.org/calendars/1167)の8日目の記事です。
 ***
 
 今年のテーマは「Diff」という事で、  
